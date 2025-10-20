@@ -1,0 +1,278 @@
+/* =======================================
+   สไตล์สำหรับข้อความใต้รูป Portfolio
+   ======================================= */
+
+.gallery-single .gallery-details {
+    background-color: #ffffff;  /* 1. เพิ่มพื้นหลังสีขาว */
+    padding: 20px;              /* 2. เพิ่มระยะห่าง (ช่องว่าง) รอบข้อความ */
+    text-align: left;           /* 3. (ถ้าต้องการ) จัดข้อความชิดซ้าย */
+    
+    /* 4. (ทางเลือก) เพิ่มเงาให้กล่องข้อความดูสวยงาม */
+    /* ถ้าธีมของคุณมีเงาที่รูปอยู่แล้ว ส่วนนี้อาจไม่จำเป็น */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+}
+
+.gallery-list .gallery-single img {
+    width: 80%; /* 1. กำหนดความกว้างของรูป (ปรับได้ตามต้องการ เช่น 70%, 90%) */
+    height: auto; /* 2. ให้ความสูงปรับตามสัดส่วน */
+    
+    /* 3. สองบรรทัดนี้คือการจัดกลาง (สำคัญ) */
+    display: block;
+    margin: 0 auto;
+}
+
+.gallery-single .gallery-details h4 {
+    font-size: 18px;       /* ขนาดหัวข้อ */
+    font-weight: 700;      /* ความหนา */
+    color: #333333;       /* สีข้อความ */
+    margin-top: 0;
+    margin-bottom: 8px;    /* ระยะห่างใต้หัวข้อ */
+}
+
+.gallery-single .gallery-details p {
+    font-size: 15px;       /* ขนาดคำอธิบาย */
+    color: #777777;       /* สีเทา */
+    margin-bottom: 0;      /* ไม่ต้องมีระยะห่างล่างสุด */
+}
+
+/* --- สไตล์สำหรับ Modal โปรเจกต์ 1 --- */
+#projectModal1 .modal-header {
+    background-color: #fcfcfc; /* สีฟ้าอ่อน */
+}
+
+#projectModal1 .modal-title {
+    color: #000000; /* สีตัวอักษรหัวข้อ */
+    font-size: 18px;       /* ขนาดหัวข้อ */
+}
+
+#projectModal1 .modal-dialog {
+    /* ใช้ max-width เพื่อให้ยัง responsive ในจอมือถือ */
+
+    /* ตัวอย่าง: กำหนดเป็น 80% ของหน้าจอ */
+    max-width: 88%;
+
+    /* หรือ ตัวอย่าง: กำหนดขนาดเป็น 900px */
+    /* max-width: 900px; */
+}
+.modal-gallery img {
+    width: 70%;
+    height: auto;  /* 👈 (แก้ไขแล้ว) ปรับความสูงอัตโนมัติตามสัดส่วน */
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+/* จัดกลางข้อความใต้รูปใน Modal */
+.modal-gallery-caption {
+    text-align: center; /* สั่งให้ข้อความจัดกลาง */
+    padding-top: 10px;  /* เว้นวรรคจากรูปด้านบน */
+    font-size: 14px;
+    color: #555;
+}
+
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal2 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+
+/* --- สไตล์สำหรับ Modal โปรเจกต์ 2 --- */
+#projectModal2 .modal-header {
+    background-color: #fcfcfc; /* สีฟ้าอ่อน */
+}
+
+#projectModal2 .modal-title {
+    color: #000000; /* สีตัวอักษรหัวข้อ */
+    font-size: 18px;       /* ขนาดหัวข้อ */
+}
+
+#projectModal2 .modal-dialog {
+    /* ใช้ max-width เพื่อให้ยัง responsive ในจอมือถือ */
+
+    /* ตัวอย่าง: กำหนดเป็น 80% ของหน้าจอ */
+    max-width: 88%;
+
+    /* หรือ ตัวอย่าง: กำหนดขนาดเป็น 900px */
+    /* max-width: 900px; */
+}
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal2 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+#projectModal2 .modal-gallery img:not(.img-logo){
+    width: 150px;
+    height: 320px;  /* 👈 (แก้ไขแล้ว) ปรับความสูงอัตโนมัติตามสัดส่วน */
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+#projectModal2 .modal-gallery .img-logo {
+    width: 200px; /* ให้กว้างเต็มพื้นที่ของ col-md-5 (พื้นที่ของมันเอง) */
+    height: auto; /* ให้ความสูงปรับตามสัดส่วนจริงของรูป */
+    object-fit: contain; /* ให้แสดงผลทั้งรูป ไม่ตัดขอบ (เหมาะกับโลโก้) */
+    box-shadow: none; /* ตัวอย่าง: อาจจะไม่ต้องมีเงา */
+    margin-bottom: 10px; /* ตัวอย่าง: เพิ่มระยะห่างข้างล่าง */
+}
+
+
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal3 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+
+/* --- สไตล์สำหรับ Modal โปรเจกต์ 2 --- */
+#projectModal3 .modal-header {
+    background-color: #fcfcfc; /* สีฟ้าอ่อน */
+}
+
+#projectModal3 .modal-title {
+    color: #000000; /* สีตัวอักษรหัวข้อ */
+    font-size: 18px;       /* ขนาดหัวข้อ */
+}
+
+#projectModal3 .modal-dialog {
+    /* ใช้ max-width เพื่อให้ยัง responsive ในจอมือถือ */
+
+    /* ตัวอย่าง: กำหนดเป็น 80% ของหน้าจอ */
+    max-width: 88%;
+
+    /* หรือ ตัวอย่าง: กำหนดขนาดเป็น 900px */
+    /* max-width: 900px; */
+}
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal3 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+#projectModal3 .modal-gallery img:not(.img-logo) {
+    width: 100%;
+    height: auto; 
+    object-fit: contain;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* สไตล์ใหม่สำหรับโลโก้ (.img-logo) เท่านั้น
+  ปรับขนาดตามใจชอบได้เลยครับ
+*/
+#projectModal3 .modal-gallery .img-logo {
+    width: 200px; /* ให้กว้างเต็มพื้นที่ของ col-md-5 (พื้นที่ของมันเอง) */
+    height: auto; /* ให้ความสูงปรับตามสัดส่วนจริงของรูป */
+    object-fit: contain; /* ให้แสดงผลทั้งรูป ไม่ตัดขอบ (เหมาะกับโลโก้) */
+    box-shadow: none; /* ตัวอย่าง: อาจจะไม่ต้องมีเงา */
+    margin-bottom: 10px; /* ตัวอย่าง: เพิ่มระยะห่างข้างล่าง */
+}
+
+
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal4 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+
+/* --- สไตล์สำหรับ Modal โปรเจกต์ 2 --- */
+#projectModal4 .modal-header {
+    background-color: #fcfcfc; /* สีฟ้าอ่อน */
+}
+
+#projectModal4 .modal-title {
+    color: #000000; /* สีตัวอักษรหัวข้อ */
+    font-size: 18px;       /* ขนาดหัวข้อ */
+}
+
+#projectModal4 .modal-dialog {
+    /* ใช้ max-width เพื่อให้ยัง responsive ในจอมือถือ */
+
+    /* ตัวอย่าง: กำหนดเป็น 80% ของหน้าจอ */
+    max-width: 88%;
+
+    /* หรือ ตัวอย่าง: กำหนดขนาดเป็น 900px */
+    /* max-width: 900px; */
+}
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal4 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+#projectModal4 .modal-gallery img:not(.img-logo) {
+    width: 100%;
+    height: auto; 
+    object-fit: contain;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* สไตล์ใหม่สำหรับโลโก้ (.img-logo) เท่านั้น
+  ปรับขนาดตามใจชอบได้เลยครับ
+*/
+#projectModal4 .modal-gallery .img-logo {
+    width: 200px; /* ให้กว้างเต็มพื้นที่ของ col-md-5 (พื้นที่ของมันเอง) */
+    height: auto; /* ให้ความสูงปรับตามสัดส่วนจริงของรูป */
+    object-fit: contain; /* ให้แสดงผลทั้งรูป ไม่ตัดขอบ (เหมาะกับโลโก้) */
+    box-shadow: none; /* ตัวอย่าง: อาจจะไม่ต้องมีเงา */
+    margin-bottom: 10px; /* ตัวอย่าง: เพิ่มระยะห่างข้างล่าง */
+}
+
+
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+
+/* --- สไตล์สำหรับ Modal โปรเจกต์ 2 --- */
+#projectModal5 .modal-header {
+    background-color: #fcfcfc; /* สีฟ้าอ่อน */
+}
+
+#projectModal5 .modal-title {
+    color: #000000; /* สีตัวอักษรหัวข้อ */
+    font-size: 18px;       /* ขนาดหัวข้อ */
+}
+
+#projectModal5 .modal-dialog {
+    /* ใช้ max-width เพื่อให้ยัง responsive ในจอมือถือ */
+
+    /* ตัวอย่าง: กำหนดเป็น 80% ของหน้าจอ */
+    max-width: 88%;
+
+    /* หรือ ตัวอย่าง: กำหนดขนาดเป็น 900px */
+    /* max-width: 900px; */
+}
+/* เพิ่มช่องว่างด้านบนสุดของ Modal Body */
+#projectModal5 .modal-body {
+    padding-top: 20px; /* << ปรับเลขตรงนี้ตามชอบ */
+}
+#projectModal5 .modal-gallery img:not(.img-logo){
+    width: 150px;
+    height: 320px;  /* 👈 (แก้ไขแล้ว) ปรับความสูงอัตโนมัติตามสัดส่วน */
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+#projectModal5 .modal-gallery .img-logo {
+    width: 200px; /* ให้กว้างเต็มพื้นที่ของ col-md-5 (พื้นที่ของมันเอง) */
+    height: auto; /* ให้ความสูงปรับตามสัดส่วนจริงของรูป */
+    object-fit: contain; /* ให้แสดงผลทั้งรูป ไม่ตัดขอบ (เหมาะกับโลโก้) */
+    box-shadow: none; /* ตัวอย่าง: อาจจะไม่ต้องมีเงา */
+    margin-bottom: 10px; /* ตัวอย่าง: เพิ่มระยะห่างข้างล่าง */
+}
